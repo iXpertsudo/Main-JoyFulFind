@@ -1,0 +1,51 @@
+h1{
+text-align: center;
+color: brown;
+font-size: 60px;
+}
+
+#Shipping{
+    text-decoration: underline;
+    color: goldenrod;
+
+}
+.paragraph{
+    font-weight: bolder;
+    font-style: italic;
+}
+#Membership{
+    background-color: gray;
+    margin: 80px;
+    padding: 30px;
+    border-radius: 50px;
+    color: gold;
+}
+#Membership h3{
+
+    text-align: center;
+    font-size: 40px;
+    
+}
+#Membership:hover{
+    background-color: black;
+    
+}
+#vip{
+    display: flex;
+    margin: 40px;
+    gap: 40px;
+
+
+}
+#main{
+    display: flex;
+
+}
+.service{
+    background-color: brown;
+    margin-right: 20px;
+    padding: 20px;
+    border-radius: 40px;
+    box-shadow: 0 0 10px bisque;
+
+}

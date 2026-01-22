@@ -1,0 +1,52 @@
+form{
+    background-color:peru;
+    width: 50%;
+    margin: 0 auto;
+    padding: 30px; 
+    border-radius: 70px;
+    box-shadow: 0 0 12px black;
+
+    
+}
+
+
+h1{
+    text-align: center;
+    font-size: 40px;
+    text-shadow: 0 0 12px blue;
+
+}
+
+label{
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+input {[type=text], input[type=email], input[type=password], input[type=tel], input[type=date], input[type=datetime-local],  input[type=select] 
+    width: 100%;
+    border-radius: 10px;
+    height: 30px;
+    border: none;
+    margin-top: 30px;
+    box-shadow: 0 0 12px violet;
+    padding-left: 10px;
+}
+
+
+button{
+    background-color: red;
+    color: antiquewhite;
+    padding: 10px;
+    border-radius: 50px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+body{
+    background-image: url("../assets/background\ 5.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+input[type=text], input[type=email], input[type=password], input[type=tel], input[type=date], input[type=datetime-local], input[type=select] 
